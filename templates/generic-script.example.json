@@ -1,0 +1,10 @@
+{
+  "id": "generic-daily",
+  "label": "通用签到脚本示例",
+  "enabled": false,
+  "platforms": ["*"],
+  "command": ["node", "./scripts/my-checkin.mjs"],
+  "timeoutSec": 180,
+  "secretRef": "my-checkin",
+  "note": "示例模板：密钥存入 <dataDir>/.signin-env.json 的 my-checkin 键下，权限 0600"
+}
